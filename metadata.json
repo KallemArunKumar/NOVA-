@@ -1,0 +1,7 @@
+{
+  "name": "Nova Voice Assistant",
+  "description": "A cutting-edge, real-time voice assistant powered by Gemini 2.5 Flash. Experience seamless voice interaction with STT, TTS, and intelligent command execution.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
